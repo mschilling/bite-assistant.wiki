@@ -27,7 +27,7 @@ An admin can:
 - [ ] add humor ;)
 - [ ] get archived orders
 - [ ] recognize user habits (machine learning)
-       - [ ] suggest sauces for certain products( pre-defined and user habits)
+        - [ ] suggest sauces for certain products( pre-defined and user habits)
 - [ ] OAuth login 
 - [ ] lock and unlock an order 
 
