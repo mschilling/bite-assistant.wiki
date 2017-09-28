@@ -6,6 +6,7 @@ A user can:
 
 - [x] sign-in
 - [x] sign-up 
+       - [ ] require a password for sign-up
 - [ ] place a new order
        - [ ] choose between open Bites
 - [ ] add items to order
@@ -23,8 +24,10 @@ An admin can:
 
 ## Optional requirements:
 
+- [ ] add humor ;)
 - [ ] get archived orders
 - [ ] recognize user habits (machine learning)
+       - [ ] suggest sauces for certain products( pre-defined and user habits)
 - [ ] OAuth login 
 - [ ] lock and unlock an order 
 
