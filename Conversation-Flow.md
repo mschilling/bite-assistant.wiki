@@ -1,9 +1,13 @@
 
-Conversation Flow =>
+Conversation Flow:
+
+All actions except "help" will require the user to be logged in.
 
 [Welcome Intent]
-user gets logged in automatically or is prompted to sign up.
-all actions except "help" require the user to be logged in.
+The User gets logged in automatically or is prompted to sign up.
+
+    log in  =>
+       user is logged in, get user orders and ask if the user wants to start a new order or edit one.
 
     sign up =>
         asks the user for the email of his current Bite account (and a code?) and connects the user if the email matches.
